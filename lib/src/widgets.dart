@@ -138,7 +138,7 @@ class LavkaVersionTile extends StatelessWidget {
                 : s.updateAvailable
                     ? 'Update available: ${s.latestLabel}'
                     : s.latestVersionCode == null
-                        ? 'Installed from Lavka'
+                        ? 'Installed from lávka'
                         : 'Up to date',
             style: s?.updateAvailable == true ? TextStyle(color: scheme.primary, fontWeight: FontWeight.w600) : null,
           ),

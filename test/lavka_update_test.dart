@@ -78,7 +78,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Version 1.0.0 (45)'), findsOneWidget);
     // The test host isn't Android, so no network check happens.
-    expect(find.text('Installed from Lavka'), findsOneWidget);
+    expect(find.text('Installed from lávka'), findsOneWidget);
   });
 
   testWidgets('version text is compact', (tester) async {
